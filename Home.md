@@ -15,5 +15,8 @@ The database schema definitions are designed using a popular tool: [DB DIAGRAM](
 
 Have a look at our database design [here](https://dbdiagram.io/d/633d252af0018a1c5f98e645)
 
+![MoringaHub](https://user-images.githubusercontent.com/38042565/221754447-8892ef5c-2d92-4023-872d-e9b209608cb0.png)
+
+
 ## 1.3 Architecture
 `=> Something about architectural design here (frontend and backend)`
